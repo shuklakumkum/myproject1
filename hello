@@ -1,0 +1,32 @@
+#first = "kumkum"
+#last = "shukla"
+#full = f"{first} {last}"
+#print(full)
+
+#courser="python programming"
+#print(courser.upper())
+#print(courser.title())
+#print(courser.rstrip())
+#print(courser.find("Pro"))
+#print(courser.replace("p","j"))
+#print("pro" in courser)
+#print("hello"  in courser)
+
+
+#x=1
+#x=1.1
+#x=1 + 2j
+
+#import math
+#print(math.ceil(2.2))
+#x=input("x: ")
+#y=int(x) + 1
+#print(f"x: {x},y {y}")
+
+
+   def multiply(numbers):
+      for number in numbers:
+         print (number)
+
+         
+   multiply(2,3,4,5)
